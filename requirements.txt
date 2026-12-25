@@ -1,0 +1,5 @@
+# ButtonStyle и icon_custom_emoji_id (Bot API 10.x) появились в aiogram 3.29
+aiogram>=3.29.0
+aiofiles==24.1.0
+# Асинхронное SQLite-хранилище пользователей и активности (database.py)
+aiosqlite>=0.20.0
